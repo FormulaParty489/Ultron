@@ -1,0 +1,3 @@
+# Keep the hosted Free-plan graph focused on product code.
+# Tests remain in GitHub and in the full local graph.
+tests/
